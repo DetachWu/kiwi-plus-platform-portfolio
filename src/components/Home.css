@@ -1,0 +1,81 @@
+.home-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #dbeafe, #ffffff, #d1fae5);
+}
+
+.home-logo {
+    width: 120px;
+    height: auto;
+    margin-bottom: 20px;
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-6px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+.home-title {
+    font-size: 48px;
+    font-weight: 800;
+    color: #333;
+    margin-bottom: 12px;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.home-slogan {
+    font-size: 20px;
+    font-weight: 400;
+    color: #555;
+    margin-bottom: 40px;
+    font-style: italic;
+}
+
+.home-buttons {
+    display: flex;
+    gap: 40px;
+}
+
+.home-button {
+    padding: 16px 32px;
+    font-size: 18px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.student-button {
+    background-color: #3b82f6;
+    color: white;
+}
+
+.student-button:hover {
+    background-color: #2563eb;
+    transform: scale(1.05);
+}
+
+.teacher-button {
+    background-color: #22c55e;
+    color: white;
+}
+
+.teacher-button:hover {
+    background-color: #16a34a;
+    transform: scale(1.05);
+}

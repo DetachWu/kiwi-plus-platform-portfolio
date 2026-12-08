@@ -1,0 +1,67 @@
+.student-container {
+    position: relative;
+    display: flex;
+    min-height: 100vh;
+}
+
+.main-content {
+    flex: 1;
+    padding: 24px;
+}
+
+.toggle-button {
+    margin-bottom: 16px;
+    padding: 8px 16px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.toggle-button:hover {
+    background-color: #2980b9;
+}
+
+.page-placeholder {
+    font-size: 24px;
+    margin-top: 24px;
+    color: #333;
+}
+
+.overlay {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 260px;
+    background-color: rgba(30, 30, 30, 0.8);
+    color: white;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.sidebar-button {
+    padding: 12px 16px;
+    text-align: left;
+    background: none;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.sidebar-button:hover {
+    background-color: #4b5563;
+}

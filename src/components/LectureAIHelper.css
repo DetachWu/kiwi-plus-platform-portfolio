@@ -1,0 +1,61 @@
+.lecture-ai-container {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    background-color: #ffffff;
+    padding: 16px;
+    border-left: 1px solid #ccc;
+}
+
+.chat-box {
+    flex: 1;
+    overflow-y: auto;
+    padding: 12px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.chat-message {
+    margin-bottom: 10px;
+}
+
+.chat-message.user pre {
+    background-color: #e8f5e9;
+    padding: 8px;
+    border-radius: 6px;
+}
+
+.chat-message.assistant pre {
+    background-color: #e3f2fd;
+    padding: 8px;
+    border-radius: 6px;
+}
+
+textarea {
+    height: 80px;
+    resize: vertical;
+    padding: 10px;
+    font-size: 14px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    margin-bottom: 8px;
+}
+
+button {
+    padding: 10px;
+    background-color: #3b82f6;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #2563eb;
+}
+
+.loading {
+    font-style: italic;
+    color: #777;
+}

@@ -1,0 +1,64 @@
+.case-agent-container {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    background: linear-gradient(135deg, #dbeafe, #ffffff, #d1fae5);
+    padding: 16px;
+    border-radius: 8px;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+}
+
+.conversation-area {
+    flex: 1;
+    overflow-y: auto;
+    margin-bottom: 12px;
+    background: #f9f9f9;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.message {
+    margin-bottom: 12px;
+}
+
+.message.user pre {
+    background-color: #e8f5e9;
+    padding: 8px;
+    border-radius: 6px;
+}
+
+.message.assistant pre {
+    background-color: #e3f2fd;
+    padding: 8px;
+    border-radius: 6px;
+}
+
+textarea {
+    height: 80px;
+    margin-bottom: 8px;
+    resize: vertical;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    padding: 8px;
+    font-size: 14px;
+}
+
+button {
+    padding: 10px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #2980b9;
+}
+
+.loading {
+    font-style: italic;
+    color: #777;
+    margin: 8px 0;
+}

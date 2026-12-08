@@ -1,0 +1,16 @@
+.lecture-upload-container {
+    display: flex;
+    gap: 20px;
+}
+
+.upload-section {
+    width: 30%;
+    border-right: 1px solid #ccc;
+}
+
+.preview-section {
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}

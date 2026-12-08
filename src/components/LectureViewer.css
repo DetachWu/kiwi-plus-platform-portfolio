@@ -1,0 +1,23 @@
+.lecture-viewer-container {
+    display: flex;
+    height: 100vh;
+}
+
+.lecture-preview {
+    width: 80%;
+    padding: 12px;
+    background-color: #f5f5f5;
+}
+
+.lecture-ai {
+    width: 20%;
+    padding: 12px;
+    border-left: 1px solid #ccc;
+    background-color: #ffffff;
+}
+
+.error {
+    color: red;
+    font-size: 16px;
+    padding: 20px;
+}
